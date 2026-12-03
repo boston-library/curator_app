@@ -1,12 +1,12 @@
 GIT
   remote: https://github.com/boston-library/curator.git
-  revision: b3438189c65f88a4582039bfe05c3b0ee5b3c97a
+  revision: eba68872047832af40c813f8e6cfcb2dc9743c74
   specs:
     curator (0.2.0)
       aasm (~> 5.5)
       activerecord-postgres_enum (~> 2.1)
       acts_as_list (~> 1.2)
-      addressable (~> 2.9)
+      addressable (~> 2.10)
       after_commit_everywhere (~> 1.6)
       alba (= 3.10)
       attr_json (~> 2.6)
@@ -112,7 +112,7 @@ GEM
     acts_as_list (1.2.4)
       activerecord (>= 6.1)
       activesupport (>= 6.1)
-    addressable (2.9.1)
+    addressable (2.10.0)
       public_suffix (>= 2.0.2, < 8.0)
     after_commit_everywhere (1.6.0)
       activerecord (>= 4.2)
